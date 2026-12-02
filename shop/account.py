@@ -2,7 +2,7 @@
 
 from dataclasses import dataclass
 
-LOYALTY_SPEND_ENABLED = True
+LOYALTY_SPEND_ENABLED = False
 
 
 @dataclass(frozen=True)

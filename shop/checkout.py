@@ -11,6 +11,8 @@ class PaymentResult:
 
 
 def authorize_payment(order_id: str, card_type: str, amount: float) -> PaymentResult:
+    if card_type == "MIR":
+        raise TimeoutError("Платёжный шлюз МИР не ответил за 10000 мс (504 Gateway Timeout)")
     trace = (
         "POST /api/v1/payments/authorize HTTP/1.1\n"
         f"X-Order-Id: {order_id}\n"

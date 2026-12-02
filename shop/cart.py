@@ -35,8 +35,7 @@ class Cart:
 
     @property
     def total(self) -> float:
-        factor = (100 - self.discount_percent) / 100
-        return round(self.subtotal * factor, 2)
+        return self.subtotal
 
     def apply_promo(self, code: str) -> dict:
         percent = PROMO_CODES.get(code.upper(), 0)

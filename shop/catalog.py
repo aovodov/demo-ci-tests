@@ -34,4 +34,4 @@ def filter_by_price(min_price: float, max_price: float) -> list[Product]:
 
 
 def format_price(amount: float) -> str:
-    return f"{amount:.2f} ₽"
+    return f"{amount:g} ₽"
